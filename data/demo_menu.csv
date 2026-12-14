@@ -1,0 +1,4 @@
+menu_item_name,restaurant_name,cuisine,description,nutrition,calories,price,serves,average_rating,image_path
+Chickpea Grain Bowl,Demo Kitchen,Mediterranean,Vegetarian bowl with chickpeas quinoa cucumber and lemon dressing,Chickpeas and quinoa,420,12.50,1,4.6,images/demo-grain-bowl.png
+Ginger Tofu Rice Bowl,Demo Kitchen,Asian-inspired,Plant-based tofu and rice with ginger and roasted greens,Tofu and rice,480,13.00,1,4.5,images/demo-tofu.png
+Tomato Basil Pasta,Demo Kitchen,Italian,Pasta with tomato basil sauce and parmesan,Pasta and parmesan,560,14.50,1,4.7,images/demo-pasta.png
