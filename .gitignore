@@ -1,0 +1,6 @@
+.env
+.env.*
+.aws/
+.venv/
+__pycache__/
+output/
